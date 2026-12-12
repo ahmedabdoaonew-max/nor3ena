@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f9e3e8">
+<title>NOURHAN — 12:12</title>
+<meta name="description" content="12:12 — A special day for Nourhan. With love, Ahmed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f9e3e8'/%3E%3Ctext x='32' y='40' font-size='22' text-anchor='middle' fill='%23b9556f' font-family='serif'%3E12%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div id="preloader" role="status" aria-live="polite">
+  <div class="pre-clock" dir="ltr"><span>12</span><i>:</i><span>12</span></div>
+  <div class="pre-bar"><b id="pre-fill"></b></div>
+  <p id="pre-text"></p>
+</div>
+
+<canvas id="petals" aria-hidden="true"></canvas>
+<div class="mist" aria-hidden="true"></div>
+
+<header id="topbar" class="topbar hidden">
+  <div class="progress" aria-hidden="true"><b id="progress-fill"></b></div>
+  <div class="topbar-row">
+    <button id="btn-music" class="icon-btn" type="button" aria-pressed="false">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <span id="step-label" class="step-label" dir="ltr"></span>
+    <button id="btn-secret" class="icon-btn" type="button"><span aria-hidden="true">✦</span></button>
+  </div>
+</header>
+
+<main id="stage" class="stage"></main>
+
+<nav id="bottomnav" class="bottomnav hidden" aria-label="التنقل">
+  <button id="btn-prev" class="nav-btn ghost" type="button"></button>
+  <button id="btn-next" class="nav-btn" type="button"></button>
+</nav>
+
+<div id="lightbox" class="overlay lightbox" hidden>
+  <button class="overlay-close" data-close type="button" aria-label="إغلاق">✕</button>
+  <button class="lb-arrow lb-prev" type="button" aria-label="السابقة">‹</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="lb-arrow lb-next" type="button" aria-label="التالية">›</button>
+  <span id="lb-count" class="lb-count" dir="ltr"></span>
+</div>
+
+<div id="secret-modal" class="overlay secret-modal" hidden>
+  <div class="secret-card">
+    <p id="secret-text"></p>
+    <button class="nav-btn" data-close type="button" id="secret-close"></button>
+  </div>
+</div>
+
+<div id="video-overlay" class="overlay video-overlay" hidden>
+  <button class="overlay-close" data-close type="button" aria-label="إغلاق الفيديو">✕</button>
+  <video id="final-video" playsinline controls preload="none"></video>
+</div>
+
+<script src="config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/music.js"></script>
+<script src="js/petals.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/interactions.js"></script>
+<script src="js/gifts.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>
