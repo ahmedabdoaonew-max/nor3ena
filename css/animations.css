@@ -1,0 +1,38 @@
+@keyframes blink{50%{opacity:.25}}
+@keyframes eq{0%,100%{height:5px}50%{height:16px}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes paperIn{from{opacity:0;transform:translateY(40px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes beat{0%{transform:scale(1)}25%{transform:scale(1.18)}45%{transform:scale(.96)}65%{transform:scale(1.1)}100%{transform:scale(1)}}
+@keyframes glow{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.08);opacity:1}}
+@keyframes sway{0%,100%{rotate:-2deg}50%{rotate:2.5deg}}
+@keyframes lightUp{from{opacity:0;filter:blur(14px);letter-spacing:.2em}to{opacity:1;filter:none;letter-spacing:-.02em}}
+@keyframes colon{0%,100%{opacity:1;text-shadow:0 0 22px rgba(201,166,107,.9)}50%{opacity:.45;text-shadow:none}}
+@keyframes nudgeY{50%{transform:translateY(5px)}}
+@keyframes nudgeR{50%{transform:translateX(6px)}}
+@keyframes nudgeL{50%{transform:translateX(-6px)}}
+@keyframes nudgeUp{50%{transform:translateY(-4px)}}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* opening: one orchestrated light-up of 12:12 */
+.screen.active .clock span.d{animation:lightUp 2s var(--ease) both}
+.screen.active .clock span.d:nth-of-type(2){animation-delay:.25s}
+.screen.active .clock .colon{animation:colon 2.4s ease-in-out 1.6s infinite}
+.screen.active .hb,.screen.active .who,.screen.active .date-chip,.screen.active .open-lines,.screen.active .open-btn{animation:fadeUp 1.2s var(--ease) both}
+.screen.active .hb{animation-delay:1.1s}.screen.active .who{animation-delay:1.4s}
+.screen.active .date-chip{animation-delay:1.7s}.screen.active .open-lines{animation-delay:2s}.screen.active .open-btn{animation-delay:2.5s}
+.rose{animation:sway 7s ease-in-out infinite;transform-origin:50% 50%}
+.rose.r-br{animation-delay:-3s}.rose.r-tr{animation-delay:-1.5s}.rose.r-bl{animation-delay:-4.5s}
+.env:not(.open){animation:drift 4s ease-in-out infinite}
+.heart-svg{animation:drift 4s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .screen{filter:none}
+}
+
+@keyframes framePulse{
+  0%,100%{box-shadow:0 0 6px 1px rgba(212,175,106,.55),0 0 14px 2px rgba(192,40,60,.25);background-position:0 0,0% 50%}
+  50%{box-shadow:0 0 16px 4px rgba(192,40,60,.7),0 0 30px 8px rgba(212,175,106,.45);background-position:0 0,100% 50%}
+}
+@media (prefers-reduced-motion:reduce){.gal figure{animation:none;box-shadow:0 0 12px 3px rgba(192,40,60,.45)}}
